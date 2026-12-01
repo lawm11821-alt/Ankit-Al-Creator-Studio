@@ -1,0 +1,1 @@
+/// <reference types="next" />\n/// <reference types="next/image" />\n/// <reference types="node" />\n
